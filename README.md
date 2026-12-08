@@ -1,5 +1,5 @@
 # Ex02 Commercial Website
-## Date: 08-04-2026
+## Date: 08-12-2026
 ## Name : KUKKADAPU CHARAN TEJ
 ## Reg No : 212224040167
 
@@ -749,7 +749,9 @@ body {
 ```
 
 ## OUTPUT
-The responsive Commercial Website renders a sticky Flexbox navigation bar, hero showcase, 4-card Flexbox product grid, About Us & service highlights, side-by-side Contact Details and User Account Sign-In panels, and a Flexbox footer with copyright, social links, and `KUKKADAPU CHARAN TEJ | 212224040167`.
+
+<img width="1200" height="2200" alt="image" src="https://github.com/user-attachments/assets/43ffed5d-7e96-415b-8841-546b8871d734" />
+
 
 ## RESULT
 The program for creating commercial website using CSS Flexbox is executed successfully.
