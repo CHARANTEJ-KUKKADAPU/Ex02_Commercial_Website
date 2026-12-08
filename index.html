@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ex02 - Atelier Minimal | Commercial Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="#home" class="brand">
+          <span class="tag">EX.02</span>
+          <span class="brand-name">Atelier Minimal</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#home">Home</a>
+          <a href="#products">Products</a>
+          <a href="#about">About Us</a>
+          <a href="#contact">Contact</a>
+          <a href="#account" class="nav-pill">Account</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-flex">
+          <div class="hero-copy">
+            <p class="eyebrow">Minimal Everyday Goods</p>
+            <h1>Calm essentials for home and workspace.</h1>
+            <p class="lead">
+              Thoughtfully proportioned objects crafted from ceramic, matte steel,
+              and natural timber for clutter-free daily routines.
+            </p>
+            <div class="hero-actions">
+              <a href="#products" class="btn-primary">Shop Collection</a>
+              <a href="#about" class="btn-secondary">Our Story</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <img
+              src="assets/hero.svg"
+              alt="Minimalist home and desk goods showcase"
+              width="420"
+              height="280"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="products" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Catalog</p>
+              <h2>Featured Products</h2>
+            </div>
+            <span class="section-note">4 minimalist essentials</span>
+          </div>
+
+          <div class="products-flex">
+            <article class="product-card">
+              <img
+                src="assets/prod1.svg"
+                alt="Pour-Over Kettle"
+                class="product-img"
+              />
+              <div class="product-body">
+                <span class="cat-tag">Kitchen</span>
+                <h3>Pour-Over Kettle</h3>
+                <p class="product-desc">Precision gooseneck spout in matte charcoal steel.</p>
+                <div class="product-foot">
+                  <span class="price">&#8377;2,499</span>
+                  <button type="button" class="btn-cart">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <img
+                src="assets/prod2.svg"
+                alt="Matte Desk Lamp"
+                class="product-img"
+              />
+              <div class="product-body">
+                <span class="cat-tag">Workspace</span>
+                <h3>Matte Desk Lamp</h3>
+                <p class="product-desc">Warm diffused task light with a weighted base.</p>
+                <div class="product-foot">
+                  <span class="price">&#8377;3,199</span>
+                  <button type="button" class="btn-cart">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <img
+                src="assets/prod3.svg"
+                alt="Linen Notebook Set"
+                class="product-img"
+              />
+              <div class="product-body">
+                <span class="cat-tag">Stationery</span>
+                <h3>Linen Notebook Set</h3>
+                <p class="product-desc">Lay-flat stitch binding with 120gsm dot-grid pages.</p>
+                <div class="product-foot">
+                  <span class="price">&#8377;799</span>
+                  <button type="button" class="btn-cart">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <img
+                src="assets/prod4.svg"
+                alt="Oak Monitor Stand"
+                class="product-img"
+              />
+              <div class="product-body">
+                <span class="cat-tag">Workspace</span>
+                <h3>Oak Monitor Stand</h3>
+                <p class="product-desc">Elevated desk shelf designed for clean cable storage.</p>
+                <div class="product-foot">
+                  <span class="price">&#8377;2,899</span>
+                  <button type="button" class="btn-cart">Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="card about-flex">
+            <div class="about-copy">
+              <p class="eyebrow">About Us</p>
+              <h2>Designed to last, never to distract</h2>
+              <p class="body-text">
+                Atelier Minimal creates functional everyday products using honest
+                materials and quiet silhouettes. Every item is tested for durability
+                and packaged in plastic-free recyclable paper.
+              </p>
+            </div>
+            <div class="services-flex">
+              <div class="service-box">
+                <h3>Free Shipping</h3>
+                <p>Complimentary delivery on orders above &#8377;1,500.</p>
+              </div>
+              <div class="service-box">
+                <h3>2-Year Warranty</h3>
+                <p>Guaranteed craft and hardware replacement coverage.</p>
+              </div>
+              <div class="service-box">
+                <h3>Easy Returns</h3>
+                <p>Hassle-free 14-day return policy on unused items.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container two-col-flex">
+          <div class="card panel">
+            <p class="eyebrow">Contact Details</p>
+            <h2>Reach Our Studio</h2>
+            <p class="body-text">
+              Questions about sizing, bulk studio orders, or shipping status?
+            </p>
+            <ul class="info-list">
+              <li><strong>Address:</strong> 42 Anna Salai, Chennai 600002</li>
+              <li><strong>Email:</strong> support@atelierminimal.example</li>
+              <li><strong>Hours:</strong> Mon – Sat, 10:00 AM – 6:30 PM</li>
+            </ul>
+            <form class="stack-form" action="#" method="post">
+              <input type="text" placeholder="Your name" required />
+              <input type="email" placeholder="Email address" required />
+              <textarea rows="2" placeholder="Order inquiry or message"></textarea>
+              <button type="submit" class="btn-secondary">Send Inquiry</button>
+            </form>
+          </div>
+
+          <div id="account" class="card panel">
+            <p class="eyebrow">User Account</p>
+            <h2>Member Sign In</h2>
+            <p class="body-text">
+              Access your saved items, manage addresses, and track active deliveries.
+            </p>
+            <form class="stack-form" action="#" method="post">
+              <label for="acct-email">Email</label>
+              <input
+                id="acct-email"
+                type="email"
+                placeholder="member@example.com"
+                required
+              />
+
+              <label for="acct-pass">Password</label>
+              <input
+                id="acct-pass"
+                type="password"
+                placeholder="Enter password"
+                required
+              />
+
+              <button type="submit" class="btn-primary">Sign In</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-flex">
+        <span>&copy; 2026 Atelier Minimal. All rights reserved.</span>
+        <div class="social-links" aria-label="Social Media">
+          <a href="#home">Instagram</a>
+          <a href="#home">X</a>
+          <a href="#home">GitHub</a>
+        </div>
+        <span class="footer-identity">KUKKADAPU CHARAN TEJ | 212224040167</span>
+      </div>
+    </footer>
+  </body>
+</html>
